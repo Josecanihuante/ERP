@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" fill="none">
+  <rect x="0" y="4" width="32" height="32" rx="6" fill="#0C6980"/>
+  <path d="M8 12 L16 28 L24 12" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M12 20 H20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <text x="40" y="27" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#1B2838">Nova</text>
+  <text x="94" y="27" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="300" fill="#0C6980">ERP</text>
+</svg>
